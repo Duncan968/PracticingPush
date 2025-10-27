@@ -11,6 +11,6 @@ package git.practicingpush;
 public class Practicingpush {
 
     public static void main(String[] args) {
-        System.out.println("Hello World, Its me!");
+        System.out.println("Hello World, Its me Duncan!");
     }
 }
